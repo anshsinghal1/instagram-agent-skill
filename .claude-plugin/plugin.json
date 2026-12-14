@@ -1,0 +1,10 @@
+{
+ "name": "instagram-agent-skill",
+ "version": "1.0.0",
+ "description": "13 Claude skills that run your Instagram with you.",
+ "author": {
+  "name": "Ansh Singhal"
+ },
+ "license": "MIT",
+ "skills": "./skills/"
+}
