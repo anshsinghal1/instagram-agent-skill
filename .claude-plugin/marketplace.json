@@ -1,0 +1,13 @@
+{
+ "name": "instagram-agent-skill",
+ "owner": {
+  "name": "Ansh Singhal"
+ },
+ "plugins": [
+  {
+   "name": "instagram-agent-skill",
+   "source": "./",
+   "description": "13 Claude skills that run your Instagram with you."
+  }
+ ]
+}

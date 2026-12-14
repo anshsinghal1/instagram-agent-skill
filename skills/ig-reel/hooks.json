@@ -1,0 +1,158 @@
+[
+ {
+  "n": 1,
+  "name": "Killed",
+  "formula": "[Tool] just killed [job or expensive thing].",
+  "example": "Claude just killed marketing agencies."
+ },
+ {
+  "n": 2,
+  "name": "Secret setting",
+  "formula": "Nobody is using this one [tool] setting.",
+  "example": "Nobody is using this one ChatGPT setting."
+ },
+ {
+  "n": 3,
+  "name": "What happens when",
+  "formula": "What happens when you ask [tool] to [bold task]?",
+  "example": "What happens when you ask ChatGPT to erase you from the internet?"
+ },
+ {
+  "n": 4,
+  "name": "You can now",
+  "formula": "You can now [big result] with [tool], for free.",
+  "example": "You can now run your whole Instagram from Claude."
+ },
+ {
+  "n": 5,
+  "name": "Never again",
+  "formula": "Give me [N] seconds and you'll never [pain] again.",
+  "example": "Give me 30 seconds and you'll never write a caption again."
+ },
+ {
+  "n": 6,
+  "name": "Stop doing",
+  "formula": "Stop [common habit]. Do this instead.",
+  "example": "Stop asking ChatGPT for captions. Do this instead."
+ },
+ {
+  "n": 7,
+  "name": "Mistakes",
+  "formula": "You're making [N] mistakes with [topic].",
+  "example": "You're making 3 mistakes every time you post a reel."
+ },
+ {
+  "n": 8,
+  "name": "If you never know",
+  "formula": "If you never know [pain], [tool] can now fix that.",
+  "example": "If you never know what to post, Claude can now fix that."
+ },
+ {
+  "n": 9,
+  "name": "How to without",
+  "formula": "How to [goal] without [obstacle].",
+  "example": "How to grow on Instagram without posting every day."
+ },
+ {
+  "n": 10,
+  "name": "Superlative",
+  "formula": "The craziest free [tool] [feature] I've found.",
+  "example": "The craziest free Claude skill I've found."
+ },
+ {
+  "n": 11,
+  "name": "Numbered favourite",
+  "formula": "[Tool] has [N] free [features], and one is crazy.",
+  "example": "Claude now has 13 free Instagram skills, and one is crazy."
+ },
+ {
+  "n": 12,
+  "name": "Copy this",
+  "formula": "Copy this [asset] to [result].",
+  "example": "Copy this prompt to plan your whole week of content."
+ },
+ {
+  "n": 13,
+  "name": "Versus",
+  "formula": "[Option A] vs [option B]. One costs you [loss].",
+  "example": "Posting daily vs posting smart. One kills your reach."
+ },
+ {
+  "n": 14,
+  "name": "Hot take",
+  "formula": "Most [category advice] is making it worse.",
+  "example": "Most posting advice is killing your reach."
+ },
+ {
+  "n": 15,
+  "name": "Scenario",
+  "formula": "[Time]. [Moment]. [Problem].",
+  "example": "11:58 PM. Reel posted. 200 views."
+ },
+ {
+  "n": 16,
+  "name": "Diagnostic",
+  "formula": "If [symptom], this is why.",
+  "example": "If your reels stall at 300 views, this is why."
+ },
+ {
+  "n": 17,
+  "name": "Third person",
+  "formula": "My [person] did [unexpected thing] and [result].",
+  "example": "My friend let Claude run her Instagram for a week."
+ },
+ {
+  "n": 18,
+  "name": "Before you",
+  "formula": "Before you post another reel, do this.",
+  "example": "Before you post another reel, watch this."
+ },
+ {
+  "n": 19,
+  "name": "Here's how you know",
+  "formula": "Here's how you know [identity].",
+  "example": "Here's how you know your hook is the problem."
+ },
+ {
+  "n": 20,
+  "name": "Belief flip",
+  "formula": "[Common belief]. [Pause.] [What actually happens].",
+  "example": "Everyone says post more. The accounts growing fastest post less."
+ },
+ {
+  "n": 21,
+  "name": "One thing",
+  "formula": "Don't miss this ONE [setting/step].",
+  "example": "Don't miss this one step after you post."
+ },
+ {
+  "n": 22,
+  "name": "Price anchor",
+  "formula": "[Service] costs $[X]. [Tool] does it free.",
+  "example": "A content strategist costs $3,000 a month. Claude does it free."
+ },
+ {
+  "n": 23,
+  "name": "Speed",
+  "formula": "I [did big task] in [short time].",
+  "example": "I planned a month of reels in 4 minutes."
+ },
+ {
+  "n": 24,
+  "name": "Question",
+  "formula": "Is [big result] too much to ask from [tool]?",
+  "example": "Is a full content team too much to ask from Claude?"
+ },
+ {
+  "n": 25,
+  "name": "You may not want",
+  "formula": "You may not want to [do X] after this.",
+  "example": "You may not want to hire a social media manager after this."
+ },
+ {
+  "n": 26,
+  "name": "Steal",
+  "formula": "Steal what's already working in your niche.",
+  "example": "Steal the reels already blowing up in your niche."
+ }
+]
